@@ -1,0 +1,645 @@
+```html
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Images/Icoon.webp">
+    <title>Domus Aurea - Rechter</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Bovenste navigatiebalk -->
+    <nav>
+        <div class="website-naam">Domus Aurea</div>
+        <div class="nav-item">
+            <a class="nav-link" href="Home.html">Home</a>
+            <div class="dropdown">
+                <a href="Home.html#informatie">Informatie over ons ProfielWerkStuk</a>
+                <a href="Home.html#keizers">Keizers</a>
+                <a href="Home.html#Schrijvers">Schrijvers</a>
+                <a href="Home.html#stamboom">Stamboom</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a class="nav-link" href="Rechter.html">Rechter</a>
+            <div class="dropdown">
+                <a href="Rechter.html#Misdaden">Misdaden van de Keizers</a>
+                <a href="Rechter.html#misdaadcaligula">Misdaden van Caligula</a>
+                <a href="Rechter.html#casus1vC">Casus 1 van Caligula</a>
+                <a href="Rechter.html#casus2vC">Casus 2 van Caligula </a>
+                <a href="Rechter.html#Misdaden van Tiberius">Misdaden van Tiberius</a>
+                <a href="Rechter.html#casus1vT">Casus 1 van Tiberius</a>
+                <a href="Rechter.html#casus2vT">Casus 2 van Tiberius</a>
+                <a href="Rechter.html#Misdaden van Nero">Misdaden van Nero</a>
+                <a href="Rechter.html#casus1vN">Casus 1 van Nero</a>
+                <a href="Rechter.html#casus2vN">Casus 2 van Nero</a>
+                <a href="Rechter.html#Oordeel">Oordeel</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a class="nav-link" href="Maatschappelijke-relevantie.html">Maatschappelijke relevantie</a>
+            <div class="dropdown">
+                <a href="Maatschappelijke-relevantie.html##Moord binnen families">Moord binnen families</a>
+                <a href="Maatschappelijke-relevantie.html#Zelfverering van machthebbers">Zelfverering van
+                    machthebbers</a>
+                <a href="Maatschappelijke-relevantie.html#Seksueelmisbruik">Seksueel misbruik</a>
+                <a href="Maatschappelijke-relevantie.html#Vrouwenmishandeling">Vrouwenmishandeling</a>
+                <a href="Maatschappelijke-relevantie.html#Straatgeweld">Straatgeweld</a>
+                <a href="Maatschappelijke-relevantie.html#Moord-op-ouder">Moord op ouder</a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <a class="nav-link" href="Bronnen.html">Bronnen</a>
+            <div class="dropdown">
+                <a href="Bronnen.html#Historischecontext">Historische context</a>
+                <a href="Bronnen.html#Betrouwbaarheid">Betrouwbaarheid</a>
+                <a href="Bronnen.html#Rechtvaardigheid">Rechtvaardigheid</a>
+                <a href="Bronnen.html#MisdadenEnContext">Misdaden en context</a>
+                <a href="Bronnen.html#Strafrechtencasussen">Strafrecht en casussen</a>
+                <a href="Bronnen.html#Plaatjes">Plaatjes</a>
+            </div>
+        </div>
+        <div class="nav-spacer"></div>
+
+        <div class="nav-extra" id="navExtra">
+            <button class="menu-knop" type="button" aria-label="Meer informatie" aria-expanded="false"
+                onclick="toggleMenu()">
+                <span class="menu-icoon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <div class="nav-extra-menu">
+                <a href="Over-ons.html#over-ons">Doeleinde</a>
+                <a href="Over-ons.html#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Zijbalk -->
+    <div class="sidebar">
+
+        <a href="#Misdaden">Misdaden</a>
+
+        <a href="#misdaadcaligula">Misdaden van Caligula</a>
+
+        <a href="#casus1vC">Casus 1 van Caligula</a>
+
+        <a href="#casus2vC">Casus 2 van Caligula </a>
+
+        <a href="#Misdaden van Tiberius">Misdaden van Tiberius</a>
+
+        <a href="#casus1vT">Casus 1 van Tiberius</a>
+
+        <a href="#casus2vT">Casus 2 van Tiberius</a>
+
+        <a href="#Misdaden van Nero">Misdaden van Nero</a>
+
+        <a href="#casus1vN">Casus 1 van Nero</a>
+
+        <a href="#casus2vN">Casus 2 van Nero</a>
+
+        <a href="#Oordeel">Oordeel</a>
+
+    </div>
+
+    <!-- Hoofdinhoud -->
+    <div class="home-content">
+
+        <!-- Informatie over de misdaden van de keizers -->
+        <section class="content-section" id="Misdaden">
+            <h1>
+                <span>
+                    Misdaden van de Keizers
+                </span>
+            </h1>
+            <p>
+                De keizers van de Julio-Claudische dynastie werden vaak beschouwd als een periode van wreedheid en
+                despotisme. Hun daden werden in de antieke bronnen vaak op een negatieve manier beschreven, wat kan
+                worden toegeschreven aan de politieke en morele waarden van die tijd.
+            </p>
+        </section>
+
+        <section class="content-section" id="misdaadcaligula">
+            <h1><span>Misdaden van Caligula</span></h1>
+            <p>
+                Zowel Suetonius als Cassius Dio beschrijven hoe Caligula zijn broer Tiberius liet vermoorden.
+                Volgens Suetonius verdacht Caligula zijn broer ervan een tegengif te hebben ingenomen om zichzelf
+                te beschermen tegen een mogelijke vergiftiging. In werkelijkheid gebruikte Tiberius volgens Suetonius
+                medicijnen tegen een chronische hoest. Caligula zag dit echter als een teken van wantrouwen en liet
+                zijn broer zonder waarschuwing executeren. Cassius Dio geeft een andere verklaring voor de moord.
+                Volgens hem was Caligula ziek en verdacht hij zijn broer ervan te hopen dat hij zou overlijden,
+                zodat Tiberius zelf de macht kon overnemen. Beide schrijvers beschrijven dus de moord op Tiberius,
+                maar geven verschillende verklaringen voor Caligula's motieven.
+                <br><br>
+                Daarnaast beschrijven beide geschiedschrijvers hoe Caligula
+                zichzelf als een god liet vereren. Suetonius geeft hiervan verschillende voorbeelden.
+                Zo liet Caligula beelden van Griekse goden voorzien van zijn eigen hoofd, liet hij een
+                tempel voor zichzelf bouwen en stelde hij priesters aan die hem moesten vereren. Ook liet
+                hij een gouden standbeeld van zichzelf in de tempel plaatsen. Cassius Dio beschrijft eveneens
+                hoe Caligula tempels voor zichzelf liet bouwen en opdracht gaf om offers aan hem te brengen alsof
+                hij een god was. Beide schrijvers laten hiermee zien hoe Caligula steeds meer goddelijke eerbewijzen
+                naar zichzelf toetrok.
+            </p>
+
+            <h3><span> Beoordeling gebaseerd op het Nederlandse strafrecht </span></h3>
+            <p>
+                We beoordelen deze casus aan de hand van het Nederlandse Wetboek van Strafrecht, met name de artikelen
+                287 en 289 Sr over doodslag en moord.
+                <br><br>
+                Volgens artikel 287 Sr is er sprake van doodslag wanneer iemand opzettelijk een ander van het leven
+                berooft. Artikel 289 Sr gaat over moord, waarbij ook sprake moet zijn van voorbedachten rade
+                (Nederlandse overheid, 2026).
+                <br><br>
+                Zowel Suetonius als Cassius Dio beschrijven dat Caligula bewust opdracht gaf om zijn broer te laten
+                doden. Hierdoor zou artikel 287 Sr van toepassing kunnen zijn. Als Caligula voldoende tijd had om over
+                zijn besluit na te denken, kan er ook sprake zijn van moord volgens artikel 289 Sr.
+                <br><br>
+                Omdat Caligula de moord liet uitvoeren door een militaire tribuun, is ook artikel 47 Sr relevant. Dit
+                artikel maakt het mogelijk om iemand strafrechtelijk verantwoordelijk te houden voor een misdrijf dat
+                hij door een ander laat uitvoeren (Nederlandse overheid, 2026).
+            </p>
+        </section>
+
+        <section class="content-section" id="casus1vC">
+            <h1><span>Casus 1 van Caligula</span></h1>
+            <h3><span>De moord van Caligula op zijn broer Tiberius. </span></h3>
+            <p>
+                Suetonius schrijft dat Caligula zijn broer Tiberius liet vermoorden omdat hij vermoedde dat Tiberius een
+                tegengif had ingenomen uit angst voor vergiftiging. Volgens Cassius Dio verdacht Caligula zijn broer
+                ervan dat hij hoopte dat Caligula door zijn ziekte zou overlijden, zodat hij zelf de macht kon
+                overnemen. Beide bronnen beschrijven dus dezelfde moord, maar geven een andere aanleiding. Omdat beide
+                auteurs de moord vermelden, nemen we deze gebeurtenis mee als eerste casus.
+            </p>
+        </section>
+
+        <section class="content-section" id="casus2vC">
+            <h1><span>Casus 2 van Caligula</span></h1>
+            <h3><span>Het opeisen van goddelijke status en eerbewijzen</span></h3>
+            <p>
+                Suetonius beschrijft hoe Caligula beelden van Griekse goden liet voorzien van zijn eigen hoofd, een
+                eigen tempel liet bouwen en een gouden standbeeld liet plaatsen. Cassius Dio beschrijft vooral hoe
+                Caligula tempels liet bouwen en offers aan zichzelf liet brengen. Beide bronnen geven dus aanwijzingen
+                dat Caligula goddelijke verering opeiste. Daarom nemen we dit mee als tweede casus.
+            </p>
+        </section>
+
+        <section class="content-section" id="Misdaden van Tiberius">
+            <h1><span>Misdaden van Tiberius</span></h1>
+            <p>
+                Zowel Suetonius als Cassius Dio beschrijven Tiberius als een keizer die zich schuldig
+                maakte aan seksueel misbruik, machtsmisbruik en wreedheden tegenover anderen.
+                Suetonius geeft hiervan verschillende uitgebreide voorbeelden.
+                Hij beschrijft onder andere het seksuele misbruik van jonge jongens en vrouwen.
+                Ook vertelt hij over Mallonia, die zich verzette tegen de seksuele avances van
+                Tiberius en uiteindelijk door hem werd aangeklaagd. Daarnaast beschrijft Suetonius
+                de slechte behandeling van Tiberius' vrouw Julia. Tijdens haar ballingschap werd zij opgesloten,
+                mocht zij geen contact hebben met anderen en werden haar financiële middelen afgenomen.
+                <br><br>
+                Ook Cassius Dio schetst een negatief beeld van Tiberius.
+                Hij beschrijft zijn wispelturige karakter, zijn gewelddadige optreden en zijn buitensporige
+                seksuele verlangens. Zo vertelt hij over de seksuele uitspattingen die plaatsvonden tijdens
+                Tiberius' verblijf op het eiland Capri. Daarnaast beschrijft hij de gebeurtenissen rondom
+                Sextus Marius, wiens dochter Tiberius begeerde. Toen Marius probeerde zijn dochter voor de
+                keizer te beschermen, liet Tiberius hem beschuldigen van incest. Vervolgens werden zowel
+                Marius als zijn dochter ter dood gebracht. Net als Suetonius beschrijft Cassius
+                Dio bovendien hoe Tiberius zijn vrouw Julia tijdens haar ballingschap liet opsluiten
+                en haar uiteindelijk liet sterven.
+            </p>
+        </section>
+
+        <section class="content-section" id="casus1vT">
+            <h1><span>Casus 1 van Tiberius</span></h1>
+            <h3><span>Het seksuele misbruik door Keizer Tiberius</span></h3>
+            <p>
+                Suetonius en Cassius Dio beschrijven allebei het seksuele grensoverschrijdende gedrag van keizer
+                Tiberius. Volgens Suetonius misbruikte Tiberius onder andere jonge jongens en zelfs baby's. Ook
+                beschrijft hij hoe Tiberius een jonge misdienaar en diens broer misbruikte. Toen de slachtoffers een
+                klacht indienden, liet hij hen mishandelen. Daarnaast probeerde hij een vrouw genaamd Mallonia seksueel
+                te dwingen. Cassius Dio beschrijft vooral de seksuele feesten die Tiberius op het eiland Capri
+                organiseerde. Ook vertelt hij over Sextus Marius, die zijn dochter probeerde te beschermen tegen
+                Tiberius. Uiteindelijk werden Marius en zijn dochter gedood. Beide schrijvers beschrijven dus hoe
+                Tiberius zijn keizerlijke macht gebruikte bij seksueel grensoverschrijdend gedrag.
+            </p>
+        </section>
+
+        <section class="content-section" id="casus2vT">
+            <h1><span>Casus 2 van Tiberius</span></h1>
+            <h3><span>Tiberius’ opsluiting en uithongering van zijn ex-vrouw Julia.</span></h3>
+            <p>
+                Suetonius en Cassius Dio beschrijven allebei hoe Tiberius zijn voormalige echtgenote Julia na haar
+                verbanning gevangenhield. Hij verbood haar volgens Suetonius om haar huis te verlaten en contact te
+                hebben met andere mensen. Daarnaast nam hij haar financiële toelage en jaarlijkse inkomsten af, waardoor
+                haar omstandigheden verslechterden. Cassius Dio vertelt dat Tiberius haar niet uit haar verbanning liet
+                terugkeren en haar opgesloten hield. Uiteindelijk overleed Julia volgens Dio door verzwakking en
+                uithongering. Suetonius legt vooral de nadruk op de beperkingen en het afnemen van haar geld, terwijl
+                Cassius Dio ook haar dood beschrijft. Beide bronnen laten zien dat Tiberius haar langdurig haar vrijheid
+                ontnam en haar onder moeilijke omstandigheden liet leven.
+            </p>
+        </section>
+
+        <section class="content-section" id="Misdaden van Nero">
+            <h1><span>Misdaden van Nero</span></h1>
+            <p>
+                Tacitus en Suetonius beschrijven allebei het gewelddadige gedrag van keizer Nero. Volgens hun
+                geschriften trok Nero 's nachts vermomd als slaaf door de straten van Rome. Daarbij mishandelde hij
+                voorbijgangers, beroofde hij winkels en viel hij mensen aan die zich verzetten. Ook beschrijven beide
+                schrijvers hoe Nero de senator Julius Montanus aanviel. Toen Montanus ontdekte wie hij had geslagen,
+                bood hij zijn excuses aan, maar Nero dwong hem uiteindelijk tot zelfmoord.
+                <br><br>
+                Daarnaast beschrijven beide schrijvers de moord op Nero's moeder Agrippina. Nero wilde haar vermoorden
+                omdat zij zich volgens hem te veel met zijn macht en bestuur bemoeide. Eerst probeerde hij haar te
+                vergiftigen, maar dit mislukte doordat Agrippina tegengif gebruikte. Vervolgens bedacht Nero een plan om
+                haar op zee te laten verdrinken met een speciaal gebouwd schip. Agrippina overleefde deze aanslag echter
+                door naar de kust te zwemmen. Uiteindelijk liet Nero haar met hulp van vlootcommandant Anicetus door
+                soldaten vermoorden.
+            </p>
+        </section>
+
+        <section class="content-section" id="casus1vN">
+            <h1><span>Casus 1 van Nero</span></h1>
+            <h3><span>Nero’s nachtelijke strooptochten en straattereur.</span></h3>
+            <p>
+                Tacitus en Suetonius beschrijven allebei hoe Nero zich 's nachts gewelddadig door de straten van Rome
+                begaf. Hij viel inwoners lastig, gebruikte geweld en beroofde winkels. Volgens Tacitus ging Nero met een
+                groep metgezellen op pad, waardoor er steeds meer onrust in Rome ontstond en anderen zijn gedrag
+                begonnen na te volgen. Ook beschrijft Tacitus hoe senator Julius Montanus Nero aanviel zonder hem te
+                herkennen. Toen Montanus ontdekte dat het de keizer was, bood hij zijn excuses aan, maar Nero dwong hem
+                tot zelfmoord. Suetonius vertelt dat Nero vermomd winkels en kroegen bezocht, mensen aanviel en gestolen
+                spullen naar zijn paleis bracht. Beide bronnen laten zien dat Nero zijn macht misbruikte en de
+                veiligheid en openbare orde in Rome bedreigde.
+            </p>
+        </section>
+
+        <section class="content-section" id="casus2vN">
+            <h1><span>Casus 2 van Nero</span></h1>
+            <h3><span>De uitgevoerde moord door Nero op Agrippina.</span></h3>
+            <p>
+                Tacitus en Suetonius beschrijven allebei hoe Nero zijn moeder Agrippina liet vermoorden.
+                De aanleiding was hun verslechterde relatie en Nero's ergernis over haar invloed en kritiek.
+                Nero wilde haar uitschakelen en bedacht verschillende plannen om haar te doden.
+                Volgens Suetonius probeerde hij haar eerst te vergiftigen en haar kamer te laten instorten.
+                Uiteindelijk bedacht Nero een plan waarbij het schip waarop Agrippina reisde zou vergaan.
+                Agrippina overleefde deze poging en bereikte de kust.
+                Daarna gaf Nero soldaten de opdracht haar alsnog te vermoorden.
+                Beide bronnen stellen Nero verantwoordelijk voor haar dood, maar Tacitus beschrijft meer details over de
+                gebeurtenissen en Nero's reacties.
+            </p>
+        </section>
+
+        <section class="content-section" id="Oordeel">
+            <h1><span>Oordeel</span></h1>
+            <h2><span>Caligula's beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Volgens het Nederlandse strafrecht kan de dood van Tiberius Gemellus worden beoordeeld aan de hand van
+                artikel 287 Sr (doodslag) en artikel 289 Sr (moord). Doodslag is het opzettelijk doden van iemand,
+                terwijl bij moord ook sprake moet zijn van voorbedachten rade. Volgens Suetonius en Cassius Dio gaf
+                Caligula bewust opdracht om zijn neef te laten doden. Als bewezen kan worden dat hij voldoende tijd had
+                om over zijn besluit na te denken, kan dit als moord worden beoordeeld. Omdat Caligula de moord door een
+                militaire tribuun liet uitvoeren, is ook artikel 47 Sr relevant. Dit artikel maakt het mogelijk om
+                iemand strafrechtelijk verantwoordelijk te houden wanneer hij een misdrijf door een ander laat uitvoeren
+                of uitlokt. Caligula zou dus ook verantwoordelijk kunnen worden gehouden zonder de moord zelf uit te
+                voeren.
+            </p>
+
+            <h2><span>Welke straf zou Caligula krijgen?</span></h2>
+            <p>
+                Voor doodslag volgens artikel 287 Sr kan Caligula maximaal 25 jaar gevangenisstraf krijgen. Als bewezen
+                wordt dat hij met voorbedachten rade handelde, kan hij volgens artikel 289 Sr worden veroordeeld voor
+                moord. Daarop staat een levenslange gevangenisstraf of maximaal 30 jaar gevangenisstraf. Wij vinden dat
+                Caligula een zware straf zou verdienen, omdat hij volgens de historische bronnen opdracht gaf om zijn
+                eigen neef te laten doden. Vooral als bewezen wordt dat hij dit bewust en weloverwogen heeft gedaan,
+                vinden wij een veroordeling voor moord passend.
+            </p>
+
+            <h2><span>Caligula's beoordeling volgens het Romeinse strafrecht van toen</span></h2>
+            <p>
+                In het Romeinse strafrecht was de <em>Lex Cornelia de sicariis et veneficiis</em> een belangrijke wet
+                tegen moord
+                en vergiftiging. Ook het laten uitvoeren van een moord kon onder deze wet vallen. Caligula zou dus
+                verantwoordelijk kunnen worden gehouden voor het organiseren en laten uitvoeren van de dood van
+                Gemellus. Daarnaast was de <em>Lex Pompeia de parricidiis</em> relevant, omdat Gemellus door zijn
+                adoptieband
+                juridisch als Caligula's zoon gold. Deze wet richtte zich op het doden van familieleden. Hoewel het
+                Romeinse recht dergelijke handelingen strafbaar stelde, was vervolging van Caligula in de praktijk zeer
+                onwaarschijnlijk. Als keizer had hij namelijk veel politieke en juridische macht en invloed op de
+                rechtspraak. Hierdoor was hij grotendeels beschermd tegen vervolging voor zijn eigen misdaden.
+            </p>
+
+            <h2><span>Welke straf zou Caligula krijgen?</span></h2>
+            <p>
+                Volgens het Romeinse recht konden de straffen verschillen per maatschappelijke klasse. Personen uit
+                hogere klassen konden worden verbannen naar een eiland en hun bezittingen verliezen. Dit werd
+                <em>deportatio</em> genoemd. Personen uit lagere klassen konden zwaardere straffen krijgen, waaronder de
+                doodstraf.
+                Omdat Gemellus door Caligula was geadopteerd, viel zijn dood mogelijk ook onder de <em>Lex Pompeia de
+                    parricidiis</em>,
+                de wet tegen familiedoding. Volgens de Romeinse jurist Modestinus kon hierop de <em>poena cullei</em>
+                (zakstraf)
+                staan, een bijzondere doodstraf voor familiedoders. Deze straf wordt beschreven in de Digest, boek 48,
+                titel 9. Ondanks deze mogelijke straffen was het onwaarschijnlijk dat Caligula als regerend keizer
+                daadwerkelijk vervolgd zou worden vanwege zijn grote macht en invloed.
+            </p>
+
+            <h2><span>Caligula's beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Het opeisen van goddelijke status en het laten bouwen van een eigen tempel zijn op zichzelf niet
+                strafbaar volgens het Nederlandse recht. Artikel 365 Sr kan wel van toepassing zijn als Caligula zijn
+                positie als keizer gebruikte om mensen te dwingen hem als god te vereren. De historische bronnen
+                bewijzen echter niet duidelijk dat mensen verplicht werden hem te aanbidden of werden gestraft als ze
+                dit weigerden. Daarom kan niet met zekerheid worden vastgesteld dat hij dit artikel heeft overtreden.
+            </p>
+
+            <h2><span>Welke straf zou Caligula krijgen?</span></h2>
+            <p>
+                Als bewezen wordt dat Caligula zijn gezag misbruikte om mensen tot verering te dwingen, kon hij volgens
+                artikel 365 Sr maximaal twee jaar gevangenisstraf of een geldboete van de vierde categorie krijgen. Op
+                basis van de beschrijvingen van Suetonius en Cassius Dio is er echter onvoldoende bewijs voor een
+                veroordeling. Het opeisen van goddelijke eerbewijzen is namelijk niet automatisch strafbaar. Vooral het
+                mogelijke misbruik van zijn macht zou hierbij doorslaggevend zijn.
+            </p>
+
+            <h2><span>Caligula's beoordeling volgens het Romeinse strafrecht van toen</span></h2>
+            <p>
+                In het Romeinse recht was de <em>Lex Iulia de maiestate</em> belangrijk voor het bestraffen van
+                majesteitsschennis, zoals verraad of het aanzetten tot opstand. Het opeisen van goddelijke status viel
+                niet automatisch onder deze wet. Philo beschrijft wel het conflict over Caligula's standbeeld in de
+                Joodse tempel in Jeruzalem. Dit laat zien dat zijn aanspraak op goddelijke eerbewijzen botste met de
+                religieuze regels van andere bevolkingsgroepen, maar bewijst niet dat hij daarmee een Romeinse wet
+                overtrad.
+            </p>
+
+            <h2><span>Welke straf zou Caligula krijgen?</span></h2>
+            <p>
+                Voor het opeisen van goddelijke status en het aannemen van goddelijke eerbewijzen is geen specifieke
+                straf bekend uit de overgeleverde Romeinse rechtsbronnen. Tacitus noemt geen straf die hier rechtstreeks
+                bij hoorde. Daarom is het niet betrouwbaar om te stellen dat Caligula hiervoor bijvoorbeeld verbanning
+                of de doodstraf zou krijgen. Er kan op basis van de beschikbare bronnen dus geen concrete Romeinse straf
+                worden vastgesteld.
+            </p>
+
+            <h2><span>Tiberius' beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Volgens het Nederlandse strafrecht vallen seksuele misdrijven onder Titel XIV van Boek 2 van het Wetboek
+                van Strafrecht. Bij seksueel misbruik van kinderen jonger dan twaalf jaar kunnen artikel 249 en artikel
+                250 Sr van toepassing zijn. Voor slachtoffers tussen de twaalf en zestien jaar zijn artikel 247 en 248
+                Sr relevant. Als de slachtoffers meerderjarig waren en er sprake was van seksuele handelingen zonder
+                toestemming, kunnen artikel 241 en 243 Sr van toepassing zijn. De beschrijvingen van Suetonius wijzen
+                erop dat Tiberius zijn macht gebruikte om seksuele handelingen af te dwingen. Welke artikelen precies
+                van toepassing zouden zijn, hangt af van de leeftijd van de slachtoffers, de aard van de handelingen en
+                de aanwezigheid van dwang of het ontbreken van toestemming. Omdat de historische bronnen niet alle
+                details geven, kan niet met zekerheid worden vastgesteld welke strafbare feiten bewezen zouden kunnen
+                worden.
+            </p>
+
+            <h2><span>Welke straf zou Tiberius krijgen?</span></h2>
+            <p>
+                De mogelijke straf hangt af van de leeftijd van de slachtoffers en de aard van het misbruik. Bij
+                seksuele handelingen met kinderen jonger dan twaalf jaar kan artikel 249 Sr een gevangenisstraf van
+                maximaal 10 jaar opleveren. Bij seksueel binnendringen kan artikel 250 Sr van toepassing zijn, met
+                maximaal 15 jaar gevangenisstraf. Voor slachtoffers tussen de twaalf en zestien jaar kan de straf
+                oplopen tot 8 jaar volgens artikel 247 Sr en tot 12 jaar bij artikel 248 Sr. Bij meerderjarige
+                slachtoffers kan artikel 241 Sr maximaal 6 jaar gevangenisstraf opleveren en artikel 243 Sr maximaal 9
+                jaar bij seksueel binnendringen. Wij vinden dat Tiberius een zware gevangenisstraf zou verdienen vanwege
+                de meerdere beschuldigingen en het misbruik van zijn machtspositie. De uiteindelijke straf zou afhangen
+                van het bewijs en de omstandigheden van de afzonderlijke gebeurtenissen.
+            </p>
+
+            <h2><span>Tiberius' beoordeling volgens het Romeinse strafrecht van toen</span></h2>
+            <p>
+                In de Romeinse tijd waren de <em>Lex Iulia de adulteriis coercendis</em> en de <em>Lex Iulia de vi
+                    publica</em>
+                belangrijke wetten. De eerste wet stelde bepaalde vormen van overspel en ongeoorloofde seksuele
+                handelingen strafbaar. Hierbij werd onderscheid gemaakt tussen <em>adulterium</em> (overspel) en
+                <em>stuprum</em>
+                (ongeoorloofde seksuele handelingen). Deze wet was echter niet specifiek gericht op seksueel misbruik.
+                De <em>Lex Iulia de vi publica</em> was daarom belangrijker voor de beschuldigingen tegen Tiberius,
+                omdat deze
+                wet betrekking had op geweld tegen personen. Volgens de Digest kon seksueel misbruik met geweld onder
+                deze wet vallen. Als de beschuldigingen van Suetonius bewezen zouden worden, zouden bepaalde handelingen
+                van Tiberius dus volgens het Romeinse recht als geweld kunnen worden beoordeeld.
+            </p>
+
+            <h2><span>Welke straf zou Tiberius krijgen?</span></h2>
+            <p>
+                Als bewezen zou worden dat Tiberius personen met geweld seksueel misbruikte, kon hij volgens de <em>Lex
+                    Iulia de vi publica</em> worden vervolgd. De Digest beschrijft dat seksueel geweld tegen jongens,
+                vrouwen en
+                andere personen onder deze wet kon vallen. De precieze straf voor deze handelingen wordt in de genoemde
+                passage niet vermeld. Wel werd volgens de wet op ontvoering van vrouwen de doodstraf genoemd, maar deze
+                straf kan niet automatisch worden toegepast op iedere vorm van seksueel misbruik. Voor de
+                beschuldigingen rondom Mallonia is eveneens geen specifieke straf vast te stellen, omdat niet duidelijk
+                wordt beschreven dat er daadwerkelijk seksueel geweld heeft plaatsgevonden. De precieze straf voor
+                Tiberius zou daarom afhangen van de bewezen handelingen en de toepasselijke Romeinse rechtsregels.
+            </p>
+
+            <h2><span>Tiberius' beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Volgens het Nederlandse strafrecht zou artikel 282 Sr (wederrechtelijke vrijheidsberoving) van
+                toepassing kunnen zijn. Tiberius verbood Julia volgens Suetonius om haar huis te verlaten en contact te
+                hebben met anderen. Daarnaast kan artikel 300 Sr (mishandeling) relevant zijn als bewezen wordt dat hij
+                haar bewust voedsel of verzorging onthield en daarmee haar gezondheid schaadde. Omdat Julia uiteindelijk
+                door verzwakking en uithongering overleed, kan artikel 282 lid 3 Sr van toepassing zijn als haar
+                overlijden aantoonbaar het gevolg was van de vrijheidsberoving. Het afnemen van haar financiële toelage
+                is op zichzelf niet automatisch strafbaar. Wel moet bewezen worden welke handelingen Tiberius heeft
+                verricht en of hij verantwoordelijk was voor haar overlijden.
+            </p>
+
+            <h2><span>Welke straf zou Tiberius krijgen?</span></h2>
+            <p>
+                Voor wederrechtelijke vrijheidsberoving staat volgens artikel 282 Sr maximaal 8 jaar gevangenisstraf.
+                Wanneer de vrijheidsberoving de dood tot gevolg heeft, kan dit oplopen tot maximaal 12 jaar. Voor
+                mishandeling volgens artikel 300 Sr staat maximaal 3 jaar gevangenisstraf, of maximaal 6 jaar wanneer de
+                mishandeling de dood tot gevolg heeft. Wij vinden dat Tiberius een zware gevangenisstraf zou verdienen
+                vanwege het opsluiten, isoleren en uithongeren van Julia. De uiteindelijke straf hangt af van het bewijs
+                en van de vraag of zijn handelen juridisch verantwoordelijk kan worden gehouden voor haar overlijden.
+            </p>
+
+            <h2><span>Tiberius' beoordeling volgens het Romeinse strafrecht van toen</span></h2>
+            <p>
+                In de Romeinse tijd was de <em>Lex Iulia de adulteriis coercendis</em> een belangrijke wet. Deze wet
+                stelde overspel strafbaar en maakte verbanning mogelijk. Julia was door Augustus op beschuldiging van
+                overspel verbannen. Dit betekende echter niet dat Tiberius automatisch het recht had om haar voedsel te
+                onthouden of haar verder op te sluiten. Suetonius, Tacitus en Cassius Dio beschrijven dat Tiberius haar
+                toelage afnam en dat zij uiteindelijk door verzwakking en gebrek aan levensmiddelen overleed. Er is
+                echter geen bekende Romeinse wet uit die periode die specifiek de straf voor het uithongeren van een
+                verbannen persoon beschrijft. Daarom kunnen we zijn gedrag juridisch beoordelen, maar niet met zekerheid
+                vaststellen welke wet hij precies overtrad.
+            </p>
+
+            <h2><span>Welke straf zou Tiberius krijgen?</span></h2>
+            <p>
+                Als bewezen zou worden dat Tiberius Julia opzettelijk voedsel onthield met als doel haar te laten
+                overlijden, zou dit mogelijk als opzettelijke levensberoving kunnen worden beoordeeld. Een relevante
+                Romeinse wet hiervoor is de <em>Lex Cornelia de sicariis et veneficiis</em>, die gericht was op moord en
+                vergiftiging. Het is echter niet duidelijk of deze wet ook rechtstreeks van toepassing was op het bewust
+                onthouden van voedsel. Daarom kunnen we niet met zekerheid zeggen of Tiberius volgens deze wet
+                veroordeeld zou worden of welke straf hij zou krijgen.
+            </p>
+
+            <h2><span>Nero's beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Nero zou volgens het Nederlandse recht mogelijk meerdere strafbare feiten hebben gepleegd. Artikel 310
+                Sr
+                gaat over diefstal en kan van toepassing zijn omdat Nero volgens Suetonius winkels binnendrong en
+                goederen meenam om deze later te verkopen. Artikel 300 Sr gaat over mishandeling en is relevant omdat
+                Nero mensen aanviel en verwondde. Daarnaast kan artikel 141 Sr van toepassing zijn als Nero samen met
+                zijn metgezellen openlijk geweld pleegde tegen personen of goederen. Artikel 285 Sr over bedreiging is
+                mogelijk relevant, maar hiervoor is niet bij alle incidenten voldoende bewijs. Of Nero veroordeeld kan
+                worden, hangt af van het bewijs en de wettelijke voorwaarden.
+            </p>
+
+            <h2><span>Welke straf zou Nero krijgen?</span></h2>
+            <p>
+                Voor diefstal volgens artikel 310 Sr kan Nero maximaal vier jaar gevangenisstraf of een geldboete van de
+                vierde categorie krijgen. Voor mishandeling volgens artikel 300 Sr kan de gevangenisstraf oplopen tot
+                drie jaar. Voor openlijk geweld in vereniging volgens artikel 141 Sr kan hij maximaal vier jaar en zes
+                maanden gevangenisstraf krijgen. Bij ernstiger gevolgen kan dit hoger zijn. Wij vinden dat Nero een
+                zware straf zou verdienen, omdat hij zijn macht misbruikte en zich volgens de bronnen schuldig maakte
+                aan diefstal, geweld en het veroorzaken van onrust. Als meerdere feiten bewezen worden, zijn meerdere
+                veroordelingen mogelijk.
+            </p>
+
+            <h2><span>Nero's beoordeling volgens het Romeinse recht van toen</span></h2>
+            <p>
+                De Romeinen maakten onderscheid tussen verschillende vormen van strafbaar gedrag. <em>Furtum</em>
+                betekende diefstal, <em>rapina</em> betekende diefstal met geweld en <em>iniuria</em> kon onder andere
+                lichamelijke mishandeling betekenen. Voor groepsgeweld was de <em>Lex Iulia de vi privata</em>
+                belangrijk.
+                Deze wet kon worden toegepast op mensen die samen met anderen geweld pleegden. De <em>Lex Iulia de vi
+                    publica</em> kon relevant zijn bij ernstiger vormen van openbaar geweld, bijvoorbeeld wanneer
+                gebouwen met
+                geweld werden binnengedrongen. Omdat de bronnen niet duidelijk vermelden dat Nero wapens gebruikte, is
+                de wet tegen particuliere geweldpleging een duidelijker aanknopingspunt. De diefstallen en
+                mishandelingen
+                konden daarnaast afzonderlijk worden beoordeeld als <em>furtum</em>, <em>rapina</em> of
+                <em>iniuria</em>.
+            </p>
+
+            <h2><span>Welke straf zou Nero krijgen?</span></h2>
+            <p>
+                Voor groepsgeweld volgens de <em>Lex Iulia de vi privata</em> kon Nero een derde van zijn vermogen
+                verliezen.
+                Ook kon hij zijn officiële eerbewijzen en het recht op bepaalde openbare functies kwijtraken. Daarnaast
+                kon
+                hij <em>infamis</em> worden, wat betekende dat zijn maatschappelijke en juridische reputatie ernstig
+                werd
+                aangetast. Voor diefstal of beroving kon hij worden verplicht twee of vier keer de waarde van de
+                gestolen
+                goederen te betalen, afhankelijk van de omstandigheden. Slachtoffers van mishandeling konden via een
+                rechtsvordering een vergoeding eisen. Ook deze veroordelingen konden leiden tot <em>infamia</em>. De
+                Romeinse
+                straffen bestonden dus vooral uit financiële gevolgen en verlies van maatschappelijke status.
+            </p>
+
+            <h2><span>Nero's beoordeling volgens het Nederlandse strafrecht</span></h2>
+            <p>
+                Volgens het Nederlandse recht zou Nero mogelijk veroordeeld kunnen worden voor doodslag of moord.
+                Artikel
+                287 Sr gaat over doodslag: het opzettelijk doden van iemand. Artikel 289 Sr gaat over moord en vereist
+                daarnaast voorbedachten rade. Tacitus en Suetonius beschrijven dat Nero meerdere pogingen deed om zijn
+                moeder Agrippina te laten doden en uiteindelijk opdracht gaf voor haar dood. Omdat hij hier volgens de
+                bronnen bewust over nadacht en anderen de opdracht gaf, zou er mogelijk sprake zijn van moord. Artikel
+                47 Sr is ook relevant, omdat iemand strafrechtelijk verantwoordelijk kan worden gehouden wanneer hij een
+                misdrijf door een ander laat uitvoeren. Dit hangt wel af van het bewijs en of aan de wettelijke
+                voorwaarden is voldaan.
+            </p>
+
+            <h2><span>Welke straf zou Nero krijgen?</span></h2>
+            <p>
+                Voor doodslag volgens artikel 287 Sr kan Nero maximaal 25 jaar gevangenisstraf krijgen. Als bewezen
+                wordt
+                dat hij met voorbedachten rade handelde, kan hij volgens artikel 289 Sr worden veroordeeld voor moord.
+                Daarop staat levenslang of maximaal 30 jaar gevangenisstraf. Wij vinden dat Nero een zeer zware straf
+                zou verdienen, omdat hij volgens de historische bronnen bewust opdracht gaf om zijn eigen moeder te
+                laten vermoorden. Als de voorbedachten rade bewezen wordt, vinden wij een veroordeling voor moord
+                passend. De uiteindelijke straf hangt af van het bewijs en de beoordeling van de rechter.
+            </p>
+
+            <h2><span>Nero's beoordeling volgens het Romeinse strafrecht van toen</span></h2>
+            <p>
+                De <em>Lex Cornelia de sicariis et veneficiis</em> was een belangrijke Romeinse wet tegen moord en
+                vergiftiging.
+                Deze wet kon worden toegepast op iemand die een ander doodde of vergif gebruikte met de bedoeling iemand
+                te doden. Daarnaast was de <em>Lex Pompeia de parricidiis</em> relevant. Deze wet richtte zich specifiek
+                op het
+                vermoorden van familieleden, waaronder de eigen ouders. Omdat Agrippina Nero's moeder was, kon zijn daad
+                worden beschouwd als <em>parricidium</em>. Nero zou dus mogelijk onder beide wetten vallen: de algemene
+                wet
+                tegen moord en de specifieke wet tegen het vermoorden van familieleden.
+            </p>
+
+            <h2><span>Welke straf zou Nero krijgen?</span></h2>
+            <p>
+                Op het vermoorden van een ouder stond volgens de Romeinse rechtsbronnen de bijzondere straf <em>poena
+                    cullei</em>. Dit was een doodstraf die speciaal bedoeld was voor het vermoorden van naaste
+                familieleden.
+                Omdat Nero zijn eigen moeder liet vermoorden, zou deze straf juridisch bij zijn misdrijf passen. Wel is
+                het belangrijk dat de beschrijving van deze straf afkomstig is uit latere Romeinse rechtsbronnen en niet
+                rechtstreeks uit Nero's eigen regeringsperiode.
+            </p>
+        </section>
+
+
+
+
+
+    </div>
+
+    <!-- JavaScript voor het openen en sluiten van informatie -->
+    <script>
+        function toonInfo(id) {
+            let info = document.getElementById(id);
+            info.classList.toggle("open");
+        }
+        const rechterMenu = document.getElementById("navExtra");
+        const menuKnop = rechterMenu.querySelector(".menu-knop");
+
+        let menuVastgezet = false;
+        let hoverGeblokkeerd = false;
+
+        rechterMenu.addEventListener("mouseenter", () => {
+            if (!menuVastgezet && !hoverGeblokkeerd) {
+                rechterMenu.classList.add("hover-open");
+            }
+        });
+
+        rechterMenu.addEventListener("mouseleave", () => {
+            rechterMenu.classList.remove("hover-open");
+            hoverGeblokkeerd = false;
+        });
+
+        function toggleMenu() {
+            menuVastgezet = !menuVastgezet;
+
+            if (menuVastgezet) {
+                hoverGeblokkeerd = false;
+                rechterMenu.classList.add("open");
+            } else {
+                rechterMenu.classList.remove("open", "hover-open");
+                hoverGeblokkeerd = true;
+            }
+
+            menuKnop.setAttribute("aria-expanded", String(menuVastgezet));
+        }
+
+    </script>
+    </script>
+
+</body>
+
+</html>
